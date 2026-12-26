@@ -10,7 +10,7 @@ import easyocr
 import matplotlib.pyplot as plt
 
 # 1. Load the Image
-image_path = r"sample images/bmw-m3-cs.jpg"
+image_path = r"sample images/Mercedes-GLE-450-AMG.jpg"
 img = cv2.imread(image_path)
 
 if img is None:
