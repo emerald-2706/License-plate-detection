@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # Load and preprocess image
-image_path = r"C:\Users\jeffi\Downloads\the-new-bmw-m3-cs-05-2018-600px.jpg"
+image_path = r"C:\Users\jeffi\License plate detection\sample images\Mercedes-GLE-450-AMG.jpg"
 img = cv2.imread(image_path)
 
 if img is None:
